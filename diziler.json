@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-27",
+  "tarih": "2026-12-28",
   "diziler": [
     { "ad": "Taşacak Bu Deniz", "tur": "turk", "konsept": "Dram · Romantik", "yer": "TRT 1 · Cuma",
       "detay": "25 Aralık Cuma reytinglerinde Total, AB ve ABC1'de birinci oldu. 2. sezonunun 13. bölümü geride kaldı.",
@@ -37,6 +37,9 @@
     { "ad": "Hamal", "tur": "turk", "konsept": "Dram · Suç", "yer": "ATV · Cuma",
       "detay": "1 Ocak'ta başlıyor. Oktay Kaynarca, Fahriye Evcen ve Caner Cindoruk başrolde.",
       "kaynak": "https://www.yeniasir.com.tr/yasam/2026/12/22/merakla-beklenen-hamal-1-ocak-cuma-basliyor" },
+    { "ad": "Güller ve Günahlar", "tur": "turk", "konsept": "Dram · Romantik", "yer": "Kanal D · Cumartesi",
+      "detay": "26 Aralık Cumartesi akşamı Total, AB ve ABC1'in üçünde de birinci oldu.",
+      "kaynak": "https://www.medyatilkisi.com.tr/26-aralik-reyting-sonuclari-aciklandi-guller-ve-gunahlar-uc-kategoride-zirvede" },
 
     { "ad": "Harry Potter", "tur": "yabanci", "konsept": "Fantastik · Macera", "yer": "HBO Max · yeni",
       "detay": "25 Aralık'ta başladı; İngiltere'de Noel günü 2,7 milyon izleyiciye ulaştı. Game of Thrones finalinden beri orada en çok izlenen HBO dizisi oldu.",
@@ -64,6 +67,15 @@
       "kaynak": "https://tomsguide.com/entertainment/netflix/emily-in-paris-season-6-review-ive-seen-the-first-2-episodes-and-lily-collins-isnt-even-the-best-part-of-her-own-show" },
     { "ad": "The Gilded Age (4. sezon)", "tur": "yabanci", "konsept": "Dönem dramı", "yer": "HBO Max · 5. sezon onaylı",
       "detay": "Sezon finali ilk üç günde ABD'de 5,4 milyon izleyiciyle dizinin rekorunu kırdı.",
-      "kaynak": "https://www.thewrap.com/media-platforms/tv/the-gilded-age-season-4-episode-8-ratings-series-high-viewership/" }
+      "kaynak": "https://www.thewrap.com/media-platforms/tv/the-gilded-age-season-4-episode-8-ratings-series-high-viewership/" },
+    { "ad": "Maxton Hall (3. sezon)", "tur": "yabanci", "konsept": "Gençlik · Romantik dram", "yer": "Prime Video · final",
+      "detay": "1. ve 2. sezonlar 60 milyon izleyiciyi aşarak Prime Video'nun İngilizce olmayan en çok izlenen orijinal dizisi oldu. 9 Aralık'ta başlayan 3. sezon dizinin finali.",
+      "kaynak": "https://deadline.com/2026/12/maxton-hall-the-world-between-us-60m-viewers-prime-record-1237253009/" },
+    { "ad": "3 Body Problem (2. sezon)", "tur": "yabanci", "konsept": "Bilim kurgu · Gerilim", "yer": "Netflix · 14 Ocak",
+      "detay": "Yaklaşık üç yıllık aradan sonra 2. sezon 14 Ocak 2027'de yayında.",
+      "kaynak": "https://www.netflix.com/tudum/articles/3-body-problem-renewed" },
+    { "ad": "NCIS: New York", "tur": "yabanci", "konsept": "Polisiye", "yer": "CBS · yeni",
+      "detay": "Ekim'de başlayan yeni NCIS dizisi, ilk sezonu sürerken 2. sezon onayı aldı.",
+      "kaynak": "https://www.showbizjunkies.com/tv/cbs-renews-ncis-new-york-cupertino-season-2/" }
   ]
 }
