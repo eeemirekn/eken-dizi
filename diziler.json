@@ -1,12 +1,12 @@
 {
-  "tarih": "2026-12-29",
+  "tarih": "2026-12-30",
   "diziler": [
     { "ad": "Taşacak Bu Deniz", "tur": "turk", "konsept": "Dram · Romantik", "yer": "TRT 1 · Cuma",
       "detay": "25 Aralık Cuma reytinglerinde Total, AB ve ABC1'de birinci oldu. 2. sezonunun 13. bölümü geride kaldı.",
       "kaynak": "https://onedio.com/haber/tasacak-bu-deniz-zirveyi-birakmadi-kizilcik-serbeti-7-yi-asti-25-aralik-cuma-reyting-sonuclari-1405713" },
     { "ad": "Uzak Şehir", "tur": "turk", "konsept": "Dram · Romantik", "yer": "Kanal D · Pazartesi",
-      "detay": "21 Aralık Pazartesi akşamı Total, AB ve ABC1'in üçünde de birinci oldu.",
-      "kaynak": "https://www.medyatilkisi.com.tr/21-aralik-reyting-sonuclari-aciklandi-uzak-sehir-uc-kategoride-birden-zirvede" },
+      "detay": "28 Aralık Pazartesi akşamı 9,98 Total reytingle birinci oldu. AB ve ABC1'de de zirvede.",
+      "kaynak": "https://www.medyatilkisi.com.tr/28-aralik-reyting-sonuclari-aciklandi-uzak-sehir-tum-kategorilerde-zirvede" },
     { "ad": "Kızılcık Şerbeti", "tur": "turk", "konsept": "Aile dramı", "yer": "Show TV · Cuma",
       "detay": "25 Aralık'ta Taşacak Bu Deniz'in ardından ikinci olmuştu. Yılbaşı arası nedeniyle 1 Ocak Cuma akşamı yeni bölümü yok.",
       "kaynak": "https://onedio.com/haber/yilbasi-haftasinda-ara-veren-dizi-sayisi-5-e-cikti-kizilcik-serbeti-nden-sonra-listeye-hangi-diziler-girdi-1406333" },
@@ -26,8 +26,8 @@
       "detay": "5,69'luk açılıştan 9,96 Total reytinge yükselerek sezonun çıkış yapan dizilerinden oldu.",
       "kaynak": "https://onedio.com/haber/sessiz-baslayip-sonradan-rakiplerini-solladilar-2026-nin-en-buyuk-reyting-surprizi-hangi-diziden-geldi-1404442" },
     { "ad": "Altı Üstü İstanbul", "tur": "turk", "konsept": "Dram", "yer": "ATV · Pazartesi",
-      "detay": "Total reytingini 4,45'lik açılıştan 9,09'a çıkararak neredeyse ikiye katladı.",
-      "kaynak": "https://onedio.com/haber/sessiz-baslayip-sonradan-rakiplerini-solladilar-2026-nin-en-buyuk-reyting-surprizi-hangi-diziden-geldi-1404442" },
+      "detay": "28 Aralık Pazartesi akşamı 7,44 Total reytingle Uzak Şehir'in ardından ikinci oldu.",
+      "kaynak": "https://www.medyatilkisi.com.tr/28-aralik-reyting-sonuclari-aciklandi-uzak-sehir-tum-kategorilerde-zirvede" },
     { "ad": "Karakuyu", "tur": "turk", "konsept": "Dram · Romantik", "yer": "Kanal D · Perşembe",
       "detay": "Onur Tuna ve Özge Törer'li yeni dizi 17 Aralık'ta başladı. 31 Aralık yılbaşı akşamı da ekranda olacak.",
       "kaynak": "https://onedio.com/haber/yilbasi-haftasinda-2-dizinin-yeni-bolumu-yok-6-kanalin-tatil-plani-ortaya-cikti-1405583" },
@@ -82,6 +82,9 @@
       "kaynak": "https://www.showbizjunkies.com/tv/cbs-renews-ncis-new-york-cupertino-season-2/" },
     { "ad": "Neuromancer", "tur": "yabanci", "konsept": "Bilim kurgu", "yer": "Apple TV · 22 Ocak",
       "detay": "William Gibson'ın romanından uyarlanan yeni dizi 22 Ocak 2027'de başlıyor.",
-      "kaynak": "https://www.cinemablend.com/television/2027-tv-premiere-date-schedule-network-streaming-series" }
+      "kaynak": "https://www.cinemablend.com/television/2027-tv-premiere-date-schedule-network-streaming-series" },
+    { "ad": "Beef", "tur": "yabanci", "konsept": "Kara komedi · Dram", "yer": "Netflix",
+      "detay": "2027 Altın Küre'de beş adaylıkla televizyon dalının lideri. Carey Mulligan ve Oscar Isaac da aday.",
+      "kaynak": "https://www.showbizjunkies.com/movies/2027-golden-globe-nominations-full-list-the-odyssey-beef/" }
   ]
 }
